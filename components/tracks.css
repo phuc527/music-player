@@ -1,0 +1,62 @@
+.tracks {
+  margin: 8px -8px 0;
+  padding: 0;
+  list-style: none;
+}
+.track {
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+}
+.track:hover {
+  background: var(--raised);
+}
+.track-play {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  padding: 8px;
+  text-align: left;
+}
+.track img,
+.player img {
+  flex: none;
+}
+.track-text {
+  display: grid;
+  flex: 1;
+  min-width: 0;
+}
+.track-title,
+.track-artist {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.track-title {
+  font-weight: 500;
+}
+.track-artist,
+.track-time {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.track-time,
+.player-seek {
+  font-variant-numeric: tabular-nums;
+}
+.track[data-current] .track-title {
+  color: var(--accent);
+}
+.icon-button {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  color: var(--muted);
+}
+.icon-button:hover {
+  color: var(--text);
+}
